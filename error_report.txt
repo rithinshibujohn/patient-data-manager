@@ -1,0 +1,5 @@
+ERROR:root:{'patient_id': 'PWER', 'name': 'Daniel Thompson', 'age': '52', 'diagnosis': 'Hypertension', 'admission_date': '2024-01-17'} -> ['Invalid Patient ID']
+ERROR:root:{'patient_id': 'P016', 'name': 'Jennifer Garcia', 'age': '26', 'diagnosis': 'Asthma', 'admission_date': '2024-13-19'} -> ['Invalid Date Format']
+ERROR:root:{'patient_id': 'P022', 'name': 'Sandra-King', 'age': '63', 'diagnosis': 'Diabetes', 'admission_date': '2024-01-22'} -> ['Invalid Name']
+ERROR:root:{'patient_id': 'P023', 'name': 'Steven Wright', 'age': '41', 'diagnosis': '', 'admission_date': '2024-01-23'} -> ['Invalid Diagnosis']
+ERROR:root:{'patient_id': 'V001', 'name': 'RESHMA', 'age': '25', 'diagnosis': 'ASTHMA', 'admission_date': '2026-01-12'} -> ['Invalid Patient ID', 'Invalid Diagnosis']
